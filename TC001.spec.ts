@@ -6,6 +6,6 @@ test('TC001_Login_Logout',async({page})=>{
     await gen.openApplication();
     await gen.login();
     await gen.logout();
-    console.log("**********************");
+    console.log("***********************");
 
 });
